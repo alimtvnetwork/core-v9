@@ -146,3 +146,7 @@ per-package-coverage.txt
 .gitmap/release-assets
 release-assets
 /.gitmap/backup
+
+# GitMap local runtime SQLite caches
+.gitmap/data/
+.gitmap/
