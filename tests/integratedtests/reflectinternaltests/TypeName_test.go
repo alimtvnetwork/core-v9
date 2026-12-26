@@ -26,8 +26,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
 )
 
 // ── TypeName ──

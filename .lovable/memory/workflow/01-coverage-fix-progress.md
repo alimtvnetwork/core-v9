@@ -15,7 +15,7 @@ type: feature
 
 ### Module Rename (core → core-v9)
 - **Status:** ✅ Done
-- **What happened:** All imports updated from `github.com/alimtvnetwork/core` to `core-v9`
+- **What happened:** All imports updated from `github.com/karim-california/core` to `core-v9`
 - **Side effect:** Minor coverage fluctuations; exposed one test failure in `corestrtests`
 
 ### Phase 1 Regression Fixes

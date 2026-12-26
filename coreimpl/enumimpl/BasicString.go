@@ -25,11 +25,11 @@ package enumimpl
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coreimpl/enumimpl/enumtype"
-	"github.com/alimtvnetwork/core-v9/coreinterface"
-	"github.com/alimtvnetwork/core-v9/defaulterr"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coreimpl/enumimpl/enumtype"
+	"github.com/karim-california/core-v9/coreinterface"
+	"github.com/karim-california/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 type BasicString struct {

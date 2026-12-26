@@ -23,7 +23,7 @@
 package errcore
 
 import (
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
 )
 
 func MeaningfulErrorWithData(

@@ -26,9 +26,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 func Test_SimpleTestCaseWrapper_String_Verification(t *testing.T) {

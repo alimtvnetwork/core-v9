@@ -23,10 +23,10 @@
 package coreinstructiontests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coreinstruction"
+	"github.com/karim-california/core-v9/coreinstruction"
 	"regexp"
 	"testing"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ══════════════════════════════════════════════════════════════════════════════

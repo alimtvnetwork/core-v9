@@ -25,7 +25,7 @@ package stringslice
 import (
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
+	"github.com/karim-california/core-v9/constants"
 )
 
 // NonWhitespaceJoin

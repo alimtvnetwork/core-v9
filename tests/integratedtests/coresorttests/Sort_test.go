@@ -26,9 +26,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coresort/intsort"
-	"github.com/alimtvnetwork/core-v9/coresort/strsort"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coresort/intsort"
+	"github.com/karim-california/core-v9/coresort/strsort"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // =============================================================================

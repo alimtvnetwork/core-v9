@@ -22,7 +22,7 @@
 
 package simplewrap
 
-import "github.com/alimtvnetwork/core-v9/internal/csvinternal"
+import "github.com/karim-california/core-v9/internal/csvinternal"
 
 // TitleSquareCsvMeta
 //

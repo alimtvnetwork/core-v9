@@ -26,8 +26,8 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── CreateDirWithFiles: file-create error path (line 62) and chmod error (line 75) ──

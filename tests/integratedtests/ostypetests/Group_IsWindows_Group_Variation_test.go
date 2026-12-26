@@ -25,8 +25,8 @@ package ostypetests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/ostype"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/ostype"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_Group_IsWindows(t *testing.T) {

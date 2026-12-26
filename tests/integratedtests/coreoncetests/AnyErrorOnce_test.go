@@ -25,8 +25,8 @@ package coreoncetests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coreonce"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/coreonce"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_AnyErrorOnce_Core(t *testing.T) {

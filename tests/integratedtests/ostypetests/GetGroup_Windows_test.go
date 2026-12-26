@@ -25,9 +25,9 @@ package ostypetests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/osconsts"
-	"github.com/alimtvnetwork/core-v9/ostype"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/osconsts"
+	"github.com/karim-california/core-v9/ostype"
 )
 
 // ── GetGroup ──

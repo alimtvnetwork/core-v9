@@ -30,13 +30,13 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/defaultcapacity"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
-	"github.com/alimtvnetwork/core-v9/pagingutil"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/defaultcapacity"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/pagingutil"
 )
 
 type AnyCollection struct {

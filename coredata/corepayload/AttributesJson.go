@@ -23,9 +23,9 @@
 package corepayload
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coreinterface/payloadinf"
-	"github.com/alimtvnetwork/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coreinterface/payloadinf"
+	"github.com/karim-california/core-v9/defaulterr"
 )
 
 // AttributesJson.go — JSON serialization, deserialization, and string methods extracted from Attributes.go

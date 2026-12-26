@@ -23,9 +23,9 @@
 package loggerinf
 
 import (
-	"github.com/alimtvnetwork/core-v9/coreinterface/enuminf"
-	"github.com/alimtvnetwork/core-v9/coreinterface/pathextendinf"
-	"github.com/alimtvnetwork/core-v9/internal/internalinterface"
+	"github.com/karim-california/core-v9/coreinterface/enuminf"
+	"github.com/karim-california/core-v9/coreinterface/pathextendinf"
+	"github.com/karim-california/core-v9/internal/internalinterface"
 )
 
 type AttrPersistentLogger interface {

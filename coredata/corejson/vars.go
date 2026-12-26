@@ -23,10 +23,10 @@
 package corejson
 
 import (
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/jsoninternal"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/jsoninternal"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
 )
 
 var (

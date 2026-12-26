@@ -26,9 +26,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/tests/testwrappers/coredynamictestwrappers"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/tests/testwrappers/coredynamictestwrappers"
 )
 
 // ==========================================================================

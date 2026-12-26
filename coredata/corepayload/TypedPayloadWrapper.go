@@ -26,9 +26,9 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/defaulterr"
 )
 
 // TypedPayloadWrapper is a generic version of PayloadWrapper where T represents

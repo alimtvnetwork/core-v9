@@ -25,8 +25,8 @@ package pagingutiltests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/pagingutil"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/pagingutil"
 )
 
 func Test_GetPagesSize_Verification(t *testing.T) {

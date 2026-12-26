@@ -26,7 +26,7 @@ import (
 	"math"
 	"sync"
 
-	"github.com/alimtvnetwork/core-v9/pagingutil"
+	"github.com/karim-california/core-v9/pagingutil"
 )
 
 // =============================================================================

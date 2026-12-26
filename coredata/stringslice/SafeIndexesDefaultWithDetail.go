@@ -23,8 +23,8 @@
 package stringslice
 
 import (
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/defaultcapacity"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/defaultcapacity"
 )
 
 // SafeIndexesDefaultWithDetail Only indexes which are present values will be included.

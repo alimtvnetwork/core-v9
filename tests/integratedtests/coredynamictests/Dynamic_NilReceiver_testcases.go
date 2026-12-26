@@ -23,9 +23,9 @@
 package coredynamictests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
-	"github.com/alimtvnetwork/core-v9/coretests/results"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coretests/results"
 )
 
 // =============================================================================

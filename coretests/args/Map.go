@@ -27,10 +27,10 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/internal/convertinternal"
-	"github.com/alimtvnetwork/core-v9/internal/msgcreator"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/internal/convertinternal"
+	"github.com/karim-california/core-v9/internal/msgcreator"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
 )
 
 type Map map[string]any

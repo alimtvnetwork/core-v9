@@ -28,10 +28,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/constants/bitsize"
-	"github.com/alimtvnetwork/core-v9/converters/coreconverted"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/constants/bitsize"
+	"github.com/karim-california/core-v9/converters/coreconverted"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 type stringTo struct{}

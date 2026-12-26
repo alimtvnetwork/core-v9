@@ -25,8 +25,8 @@ package issetter
 import (
 	"reflect"
 
-	"github.com/alimtvnetwork/core-v9/internal/csvinternal"
-	"github.com/alimtvnetwork/core-v9/simplewrap"
+	"github.com/karim-california/core-v9/internal/csvinternal"
+	"github.com/karim-california/core-v9/simplewrap"
 )
 
 var (

@@ -27,9 +27,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/converters"
-	"github.com/alimtvnetwork/core-v9/enums/versionindexes"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/converters"
+	"github.com/karim-california/core-v9/enums/versionindexes"
 )
 
 type newCreator struct{}

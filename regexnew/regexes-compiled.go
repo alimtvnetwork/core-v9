@@ -23,7 +23,7 @@
 package regexnew
 
 import (
-	"github.com/alimtvnetwork/core-v9/regconsts"
+	"github.com/karim-california/core-v9/regconsts"
 )
 
 var (

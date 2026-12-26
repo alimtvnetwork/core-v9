@@ -26,9 +26,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coreindexes"
-	"github.com/alimtvnetwork/core-v9/internal/csvinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coreindexes"
+	"github.com/karim-california/core-v9/internal/csvinternal"
 )
 
 type BytesError struct {

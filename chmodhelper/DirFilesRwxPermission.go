@@ -26,10 +26,10 @@ import (
 	"os"
 	"path"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper/chmodins"
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/chmodhelper/chmodins"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 type DirFilesWithRwxPermission struct {

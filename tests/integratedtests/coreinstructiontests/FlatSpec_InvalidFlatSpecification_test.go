@@ -25,10 +25,10 @@ package coreinstructiontests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coreinstruction"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coreinstruction"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
 )
 
 // ── FlatSpecification ──

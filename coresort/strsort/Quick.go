@@ -25,7 +25,7 @@ package strsort
 import (
 	"sort"
 
-	"github.com/alimtvnetwork/core-v9/coredata"
+	"github.com/karim-california/core-v9/coredata"
 )
 
 // QuickPtr Warning: Data gets mutated inside.

@@ -27,13 +27,13 @@ import (
 	"reflect"
 	"strconv"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/constants/bitsize"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/messages"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
-	"github.com/alimtvnetwork/core-v9/issetter"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/constants/bitsize"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/messages"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/issetter"
 )
 
 // DynamicGetters.go — Read-only accessors, type checks, and value extraction

@@ -26,7 +26,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/internal/msgformats"
+	"github.com/karim-california/core-v9/internal/msgformats"
 )
 
 // LinesToDoubleQuoteLinesWithTabs

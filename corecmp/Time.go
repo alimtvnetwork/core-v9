@@ -25,7 +25,7 @@ package corecmp
 import (
 	"time"
 
-	"github.com/alimtvnetwork/core-v9/corecomparator"
+	"github.com/karim-california/core-v9/corecomparator"
 )
 
 func Time(left, right time.Time) corecomparator.Compare {

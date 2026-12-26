@@ -23,7 +23,7 @@
 package stringstestwrapper
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests"
+	"github.com/karim-california/core-v9/coretests"
 )
 
 // StringsTestWrapper wraps BaseTestCase with typed []string accessors

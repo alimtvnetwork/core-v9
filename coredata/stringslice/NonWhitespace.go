@@ -23,7 +23,7 @@
 package stringslice
 
 import (
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
 )
 
 // NonWhitespace

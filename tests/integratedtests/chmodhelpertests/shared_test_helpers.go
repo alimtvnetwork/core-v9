@@ -27,7 +27,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/chmodhelper"
 	"github.com/smarty/assertions/should"
 	"github.com/smartystreets/goconvey/convey"
 )

@@ -22,7 +22,7 @@
 
 package coreinstruction
 
-import "github.com/alimtvnetwork/core-v9/constants"
+import "github.com/karim-california/core-v9/constants"
 
 type BaseRequestIds struct {
 	RequestIds []IdentifierWithIsGlobal `json:"RequestIds,omitempty"`

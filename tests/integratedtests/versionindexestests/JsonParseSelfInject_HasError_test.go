@@ -26,9 +26,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/enums/versionindexes"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/enums/versionindexes"
 )
 
 // Test_Cov3_JsonParseSelfInject_HasError covers

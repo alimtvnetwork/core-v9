@@ -23,8 +23,8 @@
 package coreversion
 
 import (
-	"github.com/alimtvnetwork/core-v9/corecmp"
-	"github.com/alimtvnetwork/core-v9/corecomparator"
+	"github.com/karim-california/core-v9/corecmp"
+	"github.com/karim-california/core-v9/corecomparator"
 )
 
 func Compare(

@@ -27,11 +27,11 @@ import (
 	"log/slog"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/convertinternal"
-	"github.com/alimtvnetwork/core-v9/internal/msgcreator"
-	"github.com/alimtvnetwork/core-v9/internal/msgformats"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/convertinternal"
+	"github.com/karim-california/core-v9/internal/msgcreator"
+	"github.com/karim-california/core-v9/internal/msgformats"
 )
 
 type getAssert struct {

@@ -25,8 +25,8 @@ package integratedtests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── AnyToBytes ──

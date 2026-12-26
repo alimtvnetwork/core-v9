@@ -26,11 +26,11 @@ import (
 	"os"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
-	"github.com/alimtvnetwork/core-v9/chmodhelper/chmodclasstype"
-	"github.com/alimtvnetwork/core-v9/chmodhelper/chmodins"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/chmodhelper/chmodclasstype"
+	"github.com/karim-california/core-v9/chmodhelper/chmodins"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── RwxWrapper Creation ──

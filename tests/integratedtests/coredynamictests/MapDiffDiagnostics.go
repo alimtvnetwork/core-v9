@@ -25,8 +25,8 @@ package coredynamictests
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 // MapDiffDiagnostics provides reusable diff-printing

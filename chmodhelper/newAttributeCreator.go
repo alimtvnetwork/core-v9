@@ -22,7 +22,7 @@
 
 package chmodhelper
 
-import "github.com/alimtvnetwork/core-v9/errcore"
+import "github.com/karim-california/core-v9/errcore"
 
 type newAttributeCreator struct{}
 

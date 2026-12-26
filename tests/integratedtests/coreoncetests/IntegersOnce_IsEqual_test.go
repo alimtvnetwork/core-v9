@@ -25,8 +25,8 @@ package coreoncetests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coreonce"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/coreonce"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // Test_Cov12_IntegersOnce_IsEqual_NilReceiver tests IsEqual on nil *IntegersOnce.

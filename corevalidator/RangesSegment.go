@@ -23,8 +23,8 @@
 package corevalidator
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/corerange"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/coredata/corerange"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
 )
 
 type RangesSegment struct {

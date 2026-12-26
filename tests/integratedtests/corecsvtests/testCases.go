@@ -26,8 +26,8 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/issetter"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/issetter"
 )
 
 var (

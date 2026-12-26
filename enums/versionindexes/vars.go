@@ -23,8 +23,8 @@
 package versionindexes
 
 import (
-	"github.com/alimtvnetwork/core-v9/coreimpl/enumimpl"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/coreimpl/enumimpl"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
 )
 
 var (

@@ -25,7 +25,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/chmodhelper"
 )
 
 func pathStatTest01() {

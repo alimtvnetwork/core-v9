@@ -22,7 +22,7 @@
 
 package chmodhelper
 
-import "github.com/alimtvnetwork/core-v9/internal/osconstsinternal"
+import "github.com/karim-california/core-v9/internal/osconstsinternal"
 
 type tempDirGetter struct{}
 

@@ -29,9 +29,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/defaultcapacity"
-	"github.com/alimtvnetwork/core-v9/pagingutil"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/defaultcapacity"
+	"github.com/karim-california/core-v9/pagingutil"
 )
 
 // Collection is a generic, type-safe collection that replaces

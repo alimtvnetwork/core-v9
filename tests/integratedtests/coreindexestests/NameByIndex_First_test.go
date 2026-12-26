@@ -25,8 +25,8 @@ package coreindexestests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coreindexes"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coreindexes"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ============================================================================

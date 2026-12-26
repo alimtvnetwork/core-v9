@@ -27,8 +27,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coreonce"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/coreonce"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_BoolOnce_Extended_Verification(t *testing.T) {

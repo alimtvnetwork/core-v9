@@ -25,8 +25,8 @@ package coreversiontests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coreversion"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coreversion"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // Test_Cov5_VersionDisplayMajorMinorPatch_InvalidPatch tests the IsPatchInvalid branch.

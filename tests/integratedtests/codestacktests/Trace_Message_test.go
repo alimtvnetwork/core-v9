@@ -25,8 +25,8 @@ package codestacktests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/codestack"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/codestack"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── Trace methods ──

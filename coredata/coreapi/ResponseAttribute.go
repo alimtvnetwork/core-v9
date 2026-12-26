@@ -23,7 +23,7 @@
 package coreapi
 
 import (
-	"github.com/alimtvnetwork/core-v9/reqtype"
+	"github.com/karim-california/core-v9/reqtype"
 )
 
 type ResponseAttribute struct {

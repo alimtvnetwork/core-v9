@@ -26,10 +26,10 @@ import (
 	"regexp"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coreinstruction"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
-	"github.com/alimtvnetwork/core-v9/reqtype"
+	"github.com/karim-california/core-v9/coreinstruction"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/reqtype"
 )
 
 func regexpCompile(pattern string) *regexp.Regexp {

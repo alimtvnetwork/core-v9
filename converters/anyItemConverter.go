@@ -29,10 +29,10 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coreappend"
-	"github.com/alimtvnetwork/core-v9/internal/convertinternal"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coreappend"
+	"github.com/karim-california/core-v9/internal/convertinternal"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
 )
 
 type anyItemConverter struct{}

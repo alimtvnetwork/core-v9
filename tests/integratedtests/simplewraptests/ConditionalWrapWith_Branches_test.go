@@ -26,8 +26,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/simplewrap"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/simplewrap"
 )
 
 // ── ConditionalWrapWith exhaustive branch coverage ──

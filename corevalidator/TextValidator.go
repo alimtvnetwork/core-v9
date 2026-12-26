@@ -27,11 +27,11 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coreutils/stringutil"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/msgformats"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coreutils/stringutil"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/msgformats"
 )
 
 type TextValidator struct {

@@ -23,7 +23,7 @@
 package corestr
 
 import (
-	"github.com/alimtvnetwork/core-v9/converters"
+	"github.com/karim-california/core-v9/converters"
 )
 
 type newLinkedListCollectionsCreator struct{}

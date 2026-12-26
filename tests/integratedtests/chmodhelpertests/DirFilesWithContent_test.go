@@ -25,10 +25,10 @@ package chmodhelpertests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 func Test_DirFilesWithContent_Create_Read_Verification(t *testing.T) {

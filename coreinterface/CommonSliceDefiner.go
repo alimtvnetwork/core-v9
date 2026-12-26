@@ -22,7 +22,7 @@
 
 package coreinterface
 
-import "github.com/alimtvnetwork/core-v9/internal/internalinterface"
+import "github.com/karim-california/core-v9/internal/internalinterface"
 
 type CommonSliceDefiner interface {
 	internalinterface.CommonSliceDefiner

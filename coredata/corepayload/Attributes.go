@@ -25,11 +25,11 @@ package corepayload
 import (
 	"bytes"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coreinstruction"
-	"github.com/alimtvnetwork/core-v9/coreinterface/errcoreinf"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coreinstruction"
+	"github.com/karim-california/core-v9/coreinterface/errcoreinf"
 )
 
 // Attributes holds metadata, key-value pairs, error state, and dynamic payloads

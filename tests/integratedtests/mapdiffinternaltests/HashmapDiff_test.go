@@ -27,8 +27,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/internal/mapdiffinternal"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/internal/mapdiffinternal"
 )
 
 func Test_HashmapDiff_Length_Verification(t *testing.T) {

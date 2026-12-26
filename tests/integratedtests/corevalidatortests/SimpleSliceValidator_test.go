@@ -25,10 +25,10 @@ package corevalidatortests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/corevalidator"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/corevalidator"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
 )
 
 func Test_SimpleSliceValidator_SetActual_FromSimpleSliceValidator(t *testing.T) {

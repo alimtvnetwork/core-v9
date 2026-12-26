@@ -22,7 +22,7 @@
 
 package cmdconsts
 
-import "github.com/alimtvnetwork/core-v9/constants"
+import "github.com/karim-california/core-v9/constants"
 
 const (
 	Export                                 = "export"

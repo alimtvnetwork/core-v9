@@ -22,7 +22,7 @@
 
 package errcore
 
-import "github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+import "github.com/karim-california/core-v9/internal/reflectinternal"
 
 func PathMeaningfulError(
 	rawErrType RawErrorType,

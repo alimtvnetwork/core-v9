@@ -26,8 +26,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/stringslice"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/stringslice"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── Clone ──

@@ -22,7 +22,7 @@
 
 package corefuncs
 
-import "github.com/alimtvnetwork/core-v9/errcore"
+import "github.com/karim-california/core-v9/errcore"
 
 type ResultDelegatingFuncWrapper struct {
 	Name   string

@@ -1,14 +1,14 @@
 # Project Overview
 
 ## Name
-`github.com/alimtvnetwork/core-v9` — Go shared utility framework (auk-go ecosystem)
+`github.com/karim-california/core-v9` — Go shared utility framework (auk-go ecosystem)
 
 ## Purpose
 Reusable primitives, data structures, interfaces, converters, validators, file-system helpers, testing utilities, and code-generation tools for downstream Go packages.
 
 ## Tech Stack
 - **Language:** Go 1.25
-- **Module path:** `github.com/alimtvnetwork/core-v9` (migrated from `core`)
+- **Module path:** `github.com/karim-california/core-v9` (migrated from `core`)
 - **Testing:** Custom `coretests` framework with `CaseV1`, `CaseNilSafe`, `GenericGherkins`
 - **CI/CD:** GitHub Actions + GoReleaser
 - **Tooling:** PowerShell `run.ps1` dispatcher for testing, coverage, and deployment

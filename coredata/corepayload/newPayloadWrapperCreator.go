@@ -25,11 +25,11 @@ package corepayload
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coreinterface/errcoreinf"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
-	"github.com/alimtvnetwork/core-v9/isany"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coreinterface/errcoreinf"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/isany"
 )
 
 type newPayloadWrapperCreator struct{}

@@ -22,7 +22,7 @@
 
 package enuminf
 
-import "github.com/alimtvnetwork/core-v9/coredata/corejson"
+import "github.com/karim-california/core-v9/coredata/corejson"
 
 type StandardEnumer interface {
 	BasicEnumer

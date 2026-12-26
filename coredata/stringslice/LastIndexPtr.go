@@ -22,7 +22,7 @@
 
 package stringslice
 
-import "github.com/alimtvnetwork/core-v9/constants"
+import "github.com/karim-california/core-v9/constants"
 
 func LastIndexPtr(slice []string) int {
 	return len(slice) - constants.One

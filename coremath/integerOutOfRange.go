@@ -25,8 +25,8 @@ package coremath
 import (
 	"math"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/osconsts"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/osconsts"
 )
 
 type integerOutOfRange struct{}

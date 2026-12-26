@@ -23,7 +23,7 @@
 package chmodhelpertests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 var linuxApplyRecursiveOnPathTestCase = coretestcases.CaseV1{

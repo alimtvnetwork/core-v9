@@ -27,8 +27,8 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/csvinternal"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/csvinternal"
 )
 
 type StringsOnce struct {

@@ -25,8 +25,8 @@ package coreversiontests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coreversion"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coreversion"
 )
 
 func Test_Creation_Verification(t *testing.T) {

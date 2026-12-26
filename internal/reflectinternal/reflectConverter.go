@@ -28,8 +28,8 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/alimtvnetwork/core-v9/internal/convertinternal"
-	"github.com/alimtvnetwork/core-v9/reflectcore/reflectmodel"
+	"github.com/karim-california/core-v9/internal/convertinternal"
+	"github.com/karim-california/core-v9/reflectcore/reflectmodel"
 )
 
 type reflectConverter struct{}

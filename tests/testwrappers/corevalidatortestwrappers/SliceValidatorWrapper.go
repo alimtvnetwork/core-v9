@@ -23,8 +23,8 @@
 package corevalidatortestwrappers
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
-	"github.com/alimtvnetwork/core-v9/corevalidator"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/corevalidator"
 )
 
 type SliceValidatorWrapper struct {

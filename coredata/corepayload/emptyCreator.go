@@ -23,8 +23,8 @@
 package corepayload
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/coredata/corestr"
 )
 
 type emptyCreator struct{}

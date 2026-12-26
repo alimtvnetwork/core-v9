@@ -27,7 +27,7 @@ import (
 	"log"
 	"path/filepath"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/chmodhelper"
 )
 
 func currentPackageAllFiles() []string {

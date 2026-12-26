@@ -23,8 +23,8 @@
 package typesconvtests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 var extBoolPtrTestCases = []coretestcases.CaseV1{

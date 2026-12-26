@@ -25,8 +25,8 @@ package coregenerictests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coregeneric"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/coregeneric"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ==========================================================================

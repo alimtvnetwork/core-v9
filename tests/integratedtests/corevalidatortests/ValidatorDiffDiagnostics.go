@@ -26,7 +26,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coredata/corestr"
 )
 
 // ValidatorDiffDiagnostics provides reusable diff-printing

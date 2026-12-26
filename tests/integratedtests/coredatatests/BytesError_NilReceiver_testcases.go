@@ -23,9 +23,9 @@
 package coredatatests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
-	"github.com/alimtvnetwork/core-v9/coretests/results"
+	"github.com/karim-california/core-v9/coredata"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coretests/results"
 )
 
 // =============================================================================

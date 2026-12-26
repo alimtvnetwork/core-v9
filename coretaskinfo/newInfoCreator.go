@@ -23,7 +23,7 @@
 package coretaskinfo
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coredata/corejson"
 )
 
 type newInfoCreator struct {

@@ -23,7 +23,7 @@
 package chmodhelpertestwrappers
 
 import (
-	"github.com/alimtvnetwork/core-v9/chmodhelper/chmodins"
+	"github.com/karim-california/core-v9/chmodhelper/chmodins"
 )
 
 var (

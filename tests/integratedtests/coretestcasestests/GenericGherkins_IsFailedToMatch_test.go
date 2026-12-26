@@ -25,8 +25,8 @@ package coretestcasestests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 // ── GenericGherkins Getters ──

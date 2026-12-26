@@ -26,8 +26,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/iserror"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/iserror"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_QW_Equal_BothNonNilSameMessage(t *testing.T) {

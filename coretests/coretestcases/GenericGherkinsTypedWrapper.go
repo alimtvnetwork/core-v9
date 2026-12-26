@@ -22,7 +22,7 @@
 
 package coretestcases
 
-import "github.com/alimtvnetwork/core-v9/coretests"
+import "github.com/karim-california/core-v9/coretests"
 
 // CaseTitle returns the test case title (Title or When fallback).
 //

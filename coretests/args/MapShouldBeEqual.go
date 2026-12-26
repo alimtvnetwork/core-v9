@@ -26,7 +26,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/errcore"
 	"github.com/smarty/assertions/should"
 	"github.com/smartystreets/goconvey/convey"
 )

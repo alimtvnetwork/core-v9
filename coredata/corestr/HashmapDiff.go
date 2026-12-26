@@ -23,8 +23,8 @@
 package corestr
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/internal/mapdiffinternal"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/internal/mapdiffinternal"
 )
 
 type HashmapDiff map[string]string

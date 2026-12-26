@@ -23,7 +23,7 @@
 package coredynamictestwrappers
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests"
+	"github.com/karim-california/core-v9/coretests"
 )
 
 var ReflectSetFromToValidNullNull = FromToTestWrapper{

@@ -27,8 +27,8 @@ import (
 	"testing"
 	"unsafe"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/isany"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/isany"
 )
 
 // ── ReflectNull all kinds ──

@@ -23,7 +23,7 @@
 package codestack
 
 import (
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
 )
 
 var (

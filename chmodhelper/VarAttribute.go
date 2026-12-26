@@ -23,7 +23,7 @@
 package chmodhelper
 
 import (
-	"github.com/alimtvnetwork/core-v9/issetter"
+	"github.com/karim-california/core-v9/issetter"
 )
 
 type VarAttribute struct {

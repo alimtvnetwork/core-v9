@@ -25,8 +25,8 @@ package csvinternaltests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/internal/csvinternal"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/internal/csvinternal"
 )
 
 func Test_StringsToCsvString(t *testing.T) {

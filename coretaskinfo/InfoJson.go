@@ -25,8 +25,8 @@ package coretaskinfo
 import (
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corejson"
 )
 
 func (it Info) Json() corejson.Result {

@@ -25,8 +25,8 @@ package coretests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/osconsts"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/osconsts"
 )
 
 // SkipOnUnix Skip on Unix

@@ -26,9 +26,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coreimpl/enumimpl"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coreimpl/enumimpl"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_DynamicMapDiff1(t *testing.T) {

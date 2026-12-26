@@ -26,7 +26,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/alimtvnetwork/core-v9/regexnew"
+	"github.com/karim-california/core-v9/regexnew"
 )
 
 func lazyRegExTester01() {

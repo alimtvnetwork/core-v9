@@ -30,9 +30,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coreindexes"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coreindexes"
 )
 
 type CharHashsetMap struct {

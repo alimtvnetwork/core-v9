@@ -28,12 +28,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/coreimpl/enumimpl"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/coreimpl/enumimpl"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 func Test_DynamicMapCreationDiff(t *testing.T) {

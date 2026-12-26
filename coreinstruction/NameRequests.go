@@ -22,7 +22,7 @@
 
 package coreinstruction
 
-import "github.com/alimtvnetwork/core-v9/coredata/corestr"
+import "github.com/karim-california/core-v9/coredata/corestr"
 
 type NameRequests struct {
 	Name     string               `json:"Name,omitempty"`

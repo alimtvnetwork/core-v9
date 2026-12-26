@@ -22,7 +22,7 @@
 
 package loggerinf
 
-import "github.com/alimtvnetwork/core-v9/internal/internalinterface"
+import "github.com/karim-california/core-v9/internal/internalinterface"
 
 type LoggerTyper interface {
 	internalinterface.LoggerTyper

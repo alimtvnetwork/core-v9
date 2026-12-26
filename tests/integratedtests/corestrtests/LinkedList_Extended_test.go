@@ -27,8 +27,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_Creators_Verification_LinkedlistExtended(t *testing.T) {

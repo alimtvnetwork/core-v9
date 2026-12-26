@@ -23,7 +23,7 @@
 package corecsvtests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests"
+	"github.com/karim-california/core-v9/coretests"
 )
 
 type testWrapper struct {

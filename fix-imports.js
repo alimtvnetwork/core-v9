@@ -1,8 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const OLD = 'github.com/alimtvnetwork/core-v9';
-const NEW = 'github.com/alimtvnetwork/core-v9';
+const OLD = 'github.com/karim-california/core-v9';
+const NEW = 'github.com/karim-california/core-v9';
 
 function walk(dir) {
   let results = [];

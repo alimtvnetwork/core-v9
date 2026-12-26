@@ -29,12 +29,12 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/defaulterr"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/mapdiffinternal"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/mapdiffinternal"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
 )
 
 type MapAnyItems struct {

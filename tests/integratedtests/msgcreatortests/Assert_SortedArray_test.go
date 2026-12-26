@@ -25,8 +25,8 @@ package msgcreatortests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/internal/msgcreator"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/internal/msgcreator"
 )
 
 // Cover Assert.SortedArray with isPrint=true

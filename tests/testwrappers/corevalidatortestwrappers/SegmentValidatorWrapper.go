@@ -22,7 +22,7 @@
 
 package corevalidatortestwrappers
 
-import "github.com/alimtvnetwork/core-v9/corevalidator"
+import "github.com/karim-california/core-v9/corevalidator"
 
 type SegmentValidatorWrapper struct {
 	Header                string

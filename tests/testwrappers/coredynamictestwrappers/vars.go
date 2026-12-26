@@ -22,7 +22,7 @@
 
 package coredynamictestwrappers
 
-import "github.com/alimtvnetwork/core-v9/coretests"
+import "github.com/karim-california/core-v9/coretests"
 
 var (
 	ReflectSetFromToTestCasesDraftTypeInput = coretests.DraftType{

@@ -25,8 +25,8 @@ package conditionaltests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/conditional"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/conditional"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_StringDefault_Verification(t *testing.T) {

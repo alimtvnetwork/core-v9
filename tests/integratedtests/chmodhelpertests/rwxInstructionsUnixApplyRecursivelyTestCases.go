@@ -23,8 +23,8 @@
 package chmodhelpertests
 
 import (
-	"github.com/alimtvnetwork/core-v9/chmodhelper/chmodins"
-	"github.com/alimtvnetwork/core-v9/tests/testwrappers/chmodhelpertestwrappers"
+	"github.com/karim-california/core-v9/chmodhelper/chmodins"
+	"github.com/karim-california/core-v9/tests/testwrappers/chmodhelpertestwrappers"
 )
 
 // rwxInstructionsUnixApplyRecursivelyTestCase https://ss64.com/bash/chmod.html

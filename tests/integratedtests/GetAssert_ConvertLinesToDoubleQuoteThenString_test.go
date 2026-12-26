@@ -25,8 +25,8 @@ package integratedtests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coretests"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coretests"
 )
 
 func Test_ConvertLinesToDoubleQuoteThenString_Verification(t *testing.T) {

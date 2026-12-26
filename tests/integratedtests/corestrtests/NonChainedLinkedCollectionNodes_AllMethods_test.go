@@ -28,8 +28,8 @@ package corestrtests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_NonChainedLinkedCollectionNodes_NewNonChainedLinkedCollectionNodes_creates_FromS20(t *testing.T) {

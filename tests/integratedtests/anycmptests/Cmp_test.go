@@ -25,10 +25,10 @@ package anycmptests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/anycmp"
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/anycmp"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 func Test_Cmp_Verification(t *testing.T) {

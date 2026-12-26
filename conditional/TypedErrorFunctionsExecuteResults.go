@@ -25,7 +25,7 @@ package conditional
 import (
 	"strconv"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 // TypedErrorFunctionsExecuteResults is the generic version of ErrorFunctionsExecuteResults.

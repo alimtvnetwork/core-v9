@@ -28,8 +28,8 @@ import (
 	"reflect"
 	"strconv"
 
-	"github.com/alimtvnetwork/core-v9/coreinterface/enuminf"
-	"github.com/alimtvnetwork/core-v9/internal/csvinternal"
+	"github.com/karim-california/core-v9/coreinterface/enuminf"
+	"github.com/karim-california/core-v9/internal/csvinternal"
 )
 
 type Variant byte

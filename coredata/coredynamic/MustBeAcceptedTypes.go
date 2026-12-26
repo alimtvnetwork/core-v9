@@ -25,7 +25,7 @@ package coredynamic
 import (
 	"reflect"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 func MustBeAcceptedTypes(

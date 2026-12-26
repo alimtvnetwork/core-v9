@@ -25,8 +25,8 @@ package corestr
 import (
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coregeneric"
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/coredata/coregeneric"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
 )
 
 // LeftMiddleRight is a string-specialized three-value container.

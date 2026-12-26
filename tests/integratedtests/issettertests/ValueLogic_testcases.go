@@ -23,9 +23,9 @@
 package issettertests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
-	"github.com/alimtvnetwork/core-v9/issetter"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/issetter"
 )
 
 // =============================================================================

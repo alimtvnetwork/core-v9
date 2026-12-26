@@ -25,9 +25,9 @@ package anycmptests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/anycmp"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/anycmp"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 // Coverage test for anycmp.Cmp to ensure all branches reach 100%.

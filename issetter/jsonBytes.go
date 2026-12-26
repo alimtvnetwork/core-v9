@@ -25,7 +25,7 @@ package issetter
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/constants"
+	"github.com/karim-california/core-v9/constants"
 )
 
 func jsonBytes(name string) []byte {

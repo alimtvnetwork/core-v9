@@ -23,10 +23,10 @@
 package corepayload
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/coreinterface/errcoreinf"
-	"github.com/alimtvnetwork/core-v9/coreinterface/payloadinf"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/coreinterface/errcoreinf"
+	"github.com/karim-california/core-v9/coreinterface/payloadinf"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 // AttributesSetters.go — Mutating methods extracted from Attributes.go

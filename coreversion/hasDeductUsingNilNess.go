@@ -22,7 +22,7 @@
 
 package coreversion
 
-import "github.com/alimtvnetwork/core-v9/corecomparator"
+import "github.com/karim-california/core-v9/corecomparator"
 
 func hasDeductUsingNilNess(
 	left *Version, right *Version,

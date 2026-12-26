@@ -25,11 +25,11 @@ package loggerinf
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coreinterface/entityinf"
-	"github.com/alimtvnetwork/core-v9/coreinterface/enuminf"
-	"github.com/alimtvnetwork/core-v9/coreinterface/errcoreinf"
-	"github.com/alimtvnetwork/core-v9/coreinterface/serializerinf"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coreinterface/entityinf"
+	"github.com/karim-california/core-v9/coreinterface/enuminf"
+	"github.com/karim-california/core-v9/coreinterface/errcoreinf"
+	"github.com/karim-california/core-v9/coreinterface/serializerinf"
 )
 
 type SingleLogger interface {

@@ -23,8 +23,8 @@
 package entityinf
 
 import (
-	"github.com/alimtvnetwork/core-v9/internal/internalinterface"
-	"github.com/alimtvnetwork/core-v9/internal/internalinterface/internalserializer"
+	"github.com/karim-california/core-v9/internal/internalinterface"
+	"github.com/karim-california/core-v9/internal/internalinterface/internalserializer"
 )
 
 type StandardTaskEntityDefiner interface {

@@ -26,8 +26,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coreimpl/enumimpl"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coreimpl/enumimpl"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ===================== DynamicMap =====================

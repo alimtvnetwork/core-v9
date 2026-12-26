@@ -29,13 +29,13 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/constants/bitsize"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coreindexes"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
-	"github.com/alimtvnetwork/core-v9/issetter"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/constants/bitsize"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coreindexes"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/issetter"
 )
 
 type SimpleStringOnce struct {

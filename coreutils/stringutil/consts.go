@@ -22,7 +22,7 @@
 
 package stringutil
 
-import "github.com/alimtvnetwork/core-v9/constants"
+import "github.com/karim-california/core-v9/constants"
 
 const (
 	ExpectedLeftRightLength = constants.Two

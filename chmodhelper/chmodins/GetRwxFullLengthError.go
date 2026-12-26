@@ -23,7 +23,7 @@
 package chmodins
 
 import (
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 // GetRwxFullLengthError must be 10 chars length

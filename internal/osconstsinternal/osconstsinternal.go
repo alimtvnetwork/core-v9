@@ -25,7 +25,7 @@ package osconstsinternal
 import (
 	"runtime"
 
-	"github.com/alimtvnetwork/core-v9/constants"
+	"github.com/karim-california/core-v9/constants"
 )
 
 // GOOS values https://stackoverflow.com/a/20728862

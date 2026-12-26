@@ -25,8 +25,8 @@ package corepayloadtests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corepayload"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/corepayload"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // testUserCov23, makeTypedWrapperCov23, makeCollectionCov23 are declared in Coverage23_TypedFuncs_test.go

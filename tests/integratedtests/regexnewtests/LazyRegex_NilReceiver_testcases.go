@@ -23,9 +23,9 @@
 package regexnewtests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
-	"github.com/alimtvnetwork/core-v9/coretests/results"
-	"github.com/alimtvnetwork/core-v9/regexnew"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coretests/results"
+	"github.com/karim-california/core-v9/regexnew"
 )
 
 // =============================================================================

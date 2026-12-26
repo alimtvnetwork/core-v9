@@ -23,8 +23,8 @@
 package coreinstructiontests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coreinstruction"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/coreinstruction"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
 )
 
 type stringSearchIsMatchCase struct {

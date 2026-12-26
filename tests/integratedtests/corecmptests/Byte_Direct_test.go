@@ -25,9 +25,9 @@ package corecmptests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/corecmp"
-	"github.com/alimtvnetwork/core-v9/corecomparator"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/corecmp"
+	"github.com/karim-california/core-v9/corecomparator"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_Byte_Direct_Comparison(t *testing.T) {

@@ -25,7 +25,7 @@ package coretestcases
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/results"
+	"github.com/karim-california/core-v9/coretests/results"
 )
 
 // CaseNilSafe is a test case structure for systematically testing

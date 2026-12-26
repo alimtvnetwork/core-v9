@@ -7,7 +7,7 @@ Package `coremath` provides min/max functions for numeric types and range-bounda
 ### Range Checking (Primary API)
 
 ```go
-import "github.com/alimtvnetwork/core-v9/coremath"
+import "github.com/karim-california/core-v9/coremath"
 
 // Check if a value is within a range
 coremath.IsRangeWithin.Integer(5, 1, 10)   // true

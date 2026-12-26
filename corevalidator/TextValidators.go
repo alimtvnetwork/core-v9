@@ -23,12 +23,12 @@
 package corevalidator
 
 import (
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coreinterface"
-	"github.com/alimtvnetwork/core-v9/defaultcapacity"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coreinterface"
+	"github.com/karim-california/core-v9/defaultcapacity"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
 )
 
 type TextValidators struct {

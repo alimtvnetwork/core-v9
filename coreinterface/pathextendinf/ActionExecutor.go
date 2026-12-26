@@ -22,7 +22,7 @@
 
 package pathextendinf
 
-import "github.com/alimtvnetwork/core-v9/coreinterface/errcoreinf"
+import "github.com/karim-california/core-v9/coreinterface/errcoreinf"
 
 type ActionExecutor interface {
 	HasAnyAction() bool

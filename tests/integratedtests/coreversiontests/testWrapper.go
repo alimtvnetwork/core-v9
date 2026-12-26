@@ -23,7 +23,7 @@
 package coreversiontests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 type testWrapper coretestcases.CaseV1

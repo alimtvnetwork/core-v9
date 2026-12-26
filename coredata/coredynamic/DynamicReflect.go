@@ -25,7 +25,7 @@ package coredynamic
 import (
 	"reflect"
 
-	"github.com/alimtvnetwork/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/defaulterr"
 )
 
 // DynamicReflect.go — Reflection-based operations, loops, filters, and

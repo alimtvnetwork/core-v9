@@ -7,7 +7,7 @@ type: reference
 # Reliability & Failure-Chance Report (Executive)
 
 **Date**: 2026-05-04
-**Scope**: Full spec set under `/spec/` for `github.com/alimtvnetwork/core-v9`
+**Scope**: Full spec set under `/spec/` for `github.com/karim-california/core-v9`
 **Verdict**: 🟡 **Conditionally ready.** Safe for narrow, well-bounded tasks. **Not safe** for unsupervised bulk coverage work or deprecated-API removal.
 
 ---

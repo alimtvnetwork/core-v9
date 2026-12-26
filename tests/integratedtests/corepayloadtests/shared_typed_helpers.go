@@ -25,8 +25,8 @@ package corepayloadtests
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corepayload"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/coredata/corepayload"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 // testUserTyped is a sample struct used across TypedPayloadWrapper test files.

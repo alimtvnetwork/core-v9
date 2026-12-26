@@ -26,9 +26,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
-	"github.com/alimtvnetwork/core-v9/internal/trydo"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/internal/trydo"
 )
 
 // ── WrappedErr.String() with both error AND exception (IsBothPresent path) ──

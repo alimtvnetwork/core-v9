@@ -27,8 +27,8 @@ import (
 	"regexp"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coreutils/stringutil"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coreutils/stringutil"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_QW_IsEndsWith_NegativeRemainingLength(t *testing.T) {

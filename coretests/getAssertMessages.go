@@ -22,7 +22,7 @@
 
 package coretests
 
-import "github.com/alimtvnetwork/core-v9/internal/msgcreator"
+import "github.com/karim-california/core-v9/internal/msgcreator"
 
 // IsEqualMessage
 //

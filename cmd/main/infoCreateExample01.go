@@ -25,8 +25,8 @@ package main
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/coretaskinfo"
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/coretaskinfo"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 func infoCreateExample01() {

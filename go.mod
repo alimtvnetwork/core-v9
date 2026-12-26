@@ -1,4 +1,4 @@
-module github.com/alimtvnetwork/core-v9
+module github.com/karim-california/core-v9
 
 go 1.25.0
 

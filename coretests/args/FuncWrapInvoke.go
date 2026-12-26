@@ -28,10 +28,10 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/codestack"
-	"github.com/alimtvnetwork/core-v9/internal/convertinternal"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
-	"github.com/alimtvnetwork/core-v9/internal/trydo"
+	"github.com/karim-california/core-v9/codestack"
+	"github.com/karim-california/core-v9/internal/convertinternal"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/internal/trydo"
 )
 
 // VoidCallNoReturn invokes the function ignoring return values.

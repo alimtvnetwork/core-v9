@@ -28,11 +28,11 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coreimpl/enumimpl/enumtype"
-	"github.com/alimtvnetwork/core-v9/coreinterface/enuminf"
-	"github.com/alimtvnetwork/core-v9/defaulterr"
-	"github.com/alimtvnetwork/core-v9/internal/csvinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coreimpl/enumimpl/enumtype"
+	"github.com/karim-california/core-v9/coreinterface/enuminf"
+	"github.com/karim-california/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/internal/csvinternal"
 )
 
 // Value

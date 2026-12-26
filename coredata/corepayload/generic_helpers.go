@@ -23,8 +23,8 @@
 package corepayload
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/defaulterr"
 )
 
 // DeserializePayloadTo deserializes the PayloadWrapper's Payloads bytes into T.

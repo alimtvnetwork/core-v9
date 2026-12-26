@@ -25,10 +25,10 @@ package simplewraptests
 import (
 	"reflect"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coredata/corerange"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/issetter"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coredata/corerange"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/issetter"
 )
 
 var (

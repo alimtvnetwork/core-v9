@@ -25,8 +25,8 @@ package stringutiltests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/coreutils/stringutil"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coreutils/stringutil"
 )
 
 // ── IsEmpty / IsNotEmpty ──

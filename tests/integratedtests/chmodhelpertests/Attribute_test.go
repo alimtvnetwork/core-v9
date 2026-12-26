@@ -26,8 +26,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_Attribute_ToByte_ToRwxString(t *testing.T) {

@@ -79,7 +79,7 @@ TypedSimpleResult[T]                          SimpleResult
 ### TypedDynamic[T] — Generic Wrapper (Recommended)
 
 ```go
-import "github.com/alimtvnetwork/core-v9/coredata/coredynamic"
+import "github.com/karim-california/core-v9/coredata/coredynamic"
 
 // Create a typed dynamic value
 d := coredynamic.NewTypedDynamic[string]("hello", true)

@@ -23,7 +23,7 @@
 package ostype
 
 import (
-	"github.com/alimtvnetwork/core-v9/osconsts"
+	"github.com/karim-california/core-v9/osconsts"
 )
 
 // GetGroup rawRuntimeGoos = runtime.GOOS

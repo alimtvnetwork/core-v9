@@ -25,8 +25,8 @@ package converterstests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/converters"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/converters"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── stringsTo coverage ──

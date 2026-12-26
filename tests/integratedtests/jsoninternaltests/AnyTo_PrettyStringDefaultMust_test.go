@@ -25,8 +25,8 @@ package jsoninternaltests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/internal/jsoninternal"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/internal/jsoninternal"
 )
 
 // ── AnyTo.PrettyStringDefaultMust ──

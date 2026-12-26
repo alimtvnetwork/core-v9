@@ -22,7 +22,7 @@
 
 package constants
 
-import "github.com/alimtvnetwork/core-v9/constants/bitsize"
+import "github.com/karim-california/core-v9/constants/bitsize"
 
 const (
 	ArbitraryCapacity1     = 1

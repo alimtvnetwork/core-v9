@@ -27,13 +27,13 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/constants/bitsize"
-	"github.com/alimtvnetwork/core-v9/converters/coreconverted"
-	"github.com/alimtvnetwork/core-v9/defaulterr"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
-	"github.com/alimtvnetwork/core-v9/simplewrap"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/constants/bitsize"
+	"github.com/karim-california/core-v9/converters/coreconverted"
+	"github.com/karim-california/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/simplewrap"
 )
 
 type stringsTo struct{}

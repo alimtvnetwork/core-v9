@@ -26,8 +26,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/simplewrap"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/simplewrap"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_WithStartEnd_Verification_Ext2(t *testing.T) {

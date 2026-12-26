@@ -38,8 +38,8 @@ coresort/
 
 ```go
 import (
-    "github.com/alimtvnetwork/core-v9/coresort/intsort"
-    "github.com/alimtvnetwork/core-v9/coresort/strsort"
+    "github.com/karim-california/core-v9/coresort/intsort"
+    "github.com/karim-california/core-v9/coresort/strsort"
 )
 
 // Sort integers ascending

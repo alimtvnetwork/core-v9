@@ -23,8 +23,8 @@
 package chmodhelper
 
 import (
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/issetter"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/issetter"
 )
 
 func ParseRwxToVarAttribute(rwx string) (varAttribute *VarAttribute, err error) {

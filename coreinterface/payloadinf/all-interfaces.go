@@ -23,10 +23,10 @@
 package payloadinf
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/coreinterface"
-	"github.com/alimtvnetwork/core-v9/coreinterface/entityinf"
-	"github.com/alimtvnetwork/core-v9/coreinterface/errcoreinf"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coreinterface"
+	"github.com/karim-california/core-v9/coreinterface/entityinf"
+	"github.com/karim-california/core-v9/coreinterface/errcoreinf"
 )
 
 type AttributesBinder interface {

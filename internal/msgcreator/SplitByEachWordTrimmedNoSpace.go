@@ -26,7 +26,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/coredata/stringslice"
+	"github.com/karim-california/core-v9/coredata/stringslice"
 )
 
 func SplitByEachWordTrimmedNoSpace(

@@ -25,8 +25,8 @@ package corerange
 import (
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coreindexes"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coreindexes"
 )
 
 type StartEndString struct {

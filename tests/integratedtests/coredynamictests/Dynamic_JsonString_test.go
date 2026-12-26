@@ -25,8 +25,8 @@ package coredynamictests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── Dynamic — DynamicJson.go ──

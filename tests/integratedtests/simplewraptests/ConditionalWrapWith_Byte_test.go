@@ -25,8 +25,8 @@ package simplewraptests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/simplewrap"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/simplewrap"
 )
 
 // ── ConditionalWrapWith (startChar byte, input string, endChar byte) ──

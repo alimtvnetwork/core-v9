@@ -132,7 +132,7 @@ Embeddable struct with `IsIgnoreCase bool` field. Provides `IsCaseSensitive()`, 
 ## Usage
 
 ```go
-import "github.com/alimtvnetwork/core-v9/corecomparator"
+import "github.com/karim-california/core-v9/corecomparator"
 
 result := someCompareFunc(a, b)
 

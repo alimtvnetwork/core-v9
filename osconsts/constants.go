@@ -23,7 +23,7 @@
 package osconsts
 
 import (
-	"github.com/alimtvnetwork/core-v9/internal/osconstsinternal"
+	"github.com/karim-california/core-v9/internal/osconstsinternal"
 )
 
 // GOOS values https://stackoverflow.com/a/20728862

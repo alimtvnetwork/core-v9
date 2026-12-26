@@ -25,8 +25,8 @@ package isanytests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/isany"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/isany"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_Conclusive_BothReflectNull(t *testing.T) {

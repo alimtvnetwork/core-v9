@@ -25,11 +25,11 @@ package corerangestests
 import (
 	"reflect"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corerange"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/corevalidator"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
-	"github.com/alimtvnetwork/core-v9/issetter"
+	"github.com/karim-california/core-v9/coredata/corerange"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/corevalidator"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/issetter"
 )
 
 var (

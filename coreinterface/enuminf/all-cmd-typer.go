@@ -22,7 +22,7 @@
 
 package enuminf
 
-import "github.com/alimtvnetwork/core-v9/internal/internalinterface/internalenuminf"
+import "github.com/karim-california/core-v9/internal/internalinterface/internalenuminf"
 
 type BaseCmdTyper interface {
 	BasicEnumer

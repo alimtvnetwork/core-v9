@@ -23,8 +23,8 @@
 package args
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/internal/reflectinternal"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/internal/reflectinternal"
 )
 
 // FourFunc holds four typed positional arguments plus a WorkFunc for

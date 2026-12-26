@@ -1,6 +1,6 @@
 ---
 name: Module rename core to core-v9
-description: Tracks the migration from github.com/alimtvnetwork/core to core-v9 across all files
+description: Tracks the migration from github.com/karim-california/core to core-v9 across all files
 type: workflow
 ---
 
@@ -9,7 +9,7 @@ type: workflow
 ## Status: ✅ Done
 
 ## What Changed
-- `go.mod` module path: `github.com/alimtvnetwork/core` → `github.com/alimtvnetwork/core-v9`
+- `go.mod` module path: `github.com/karim-california/core` → `github.com/karim-california/core-v9`
 - All Go source files: import paths updated (~700+ files)
 - All test files: import paths updated
 - All spec/doc files: references updated

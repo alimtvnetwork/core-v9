@@ -25,9 +25,9 @@ package reflectmodeltests
 import (
 	"reflect"
 
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
-	"github.com/alimtvnetwork/core-v9/coretests/results"
-	"github.com/alimtvnetwork/core-v9/reflectcore/reflectmodel"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/coretests/results"
+	"github.com/karim-california/core-v9/reflectcore/reflectmodel"
 )
 
 // =============================================================================

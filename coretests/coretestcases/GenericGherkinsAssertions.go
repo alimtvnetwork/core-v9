@@ -25,7 +25,7 @@ package coretestcases
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 // ShouldBeEqual asserts that actLines match ExpectedLines using

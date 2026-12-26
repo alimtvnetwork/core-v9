@@ -23,8 +23,8 @@
 package chmodhelper
 
 import (
-	"github.com/alimtvnetwork/core-v9/conditional"
-	"github.com/alimtvnetwork/core-v9/constants"
+	"github.com/karim-california/core-v9/conditional"
+	"github.com/karim-california/core-v9/constants"
 )
 
 type Attribute struct {

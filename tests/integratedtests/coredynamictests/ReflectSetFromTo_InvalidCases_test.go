@@ -26,11 +26,11 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/converters"
-	"github.com/alimtvnetwork/core-v9/coredata/coredynamic"
-	"github.com/alimtvnetwork/core-v9/corevalidator"
-	"github.com/alimtvnetwork/core-v9/internal/trydo"
-	"github.com/alimtvnetwork/core-v9/tests/testwrappers/coredynamictestwrappers"
+	"github.com/karim-california/core-v9/converters"
+	"github.com/karim-california/core-v9/coredata/coredynamic"
+	"github.com/karim-california/core-v9/corevalidator"
+	"github.com/karim-california/core-v9/internal/trydo"
+	"github.com/karim-california/core-v9/tests/testwrappers/coredynamictestwrappers"
 )
 
 // Test_ReflectSetFromTo_ValidCases

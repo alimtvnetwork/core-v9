@@ -27,9 +27,9 @@ import (
 	"log/slog"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/internal/convertinternal"
-	"github.com/alimtvnetwork/core-v9/internal/msgformats"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/internal/convertinternal"
+	"github.com/karim-california/core-v9/internal/msgformats"
 )
 
 type getAssert struct{}

@@ -23,9 +23,9 @@
 package corerangestests
 
 import (
-	"github.com/alimtvnetwork/core-v9/coredata/corerange"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/corevalidator"
+	"github.com/karim-california/core-v9/coredata/corerange"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/corevalidator"
 )
 
 type testWrapper struct {

@@ -25,8 +25,8 @@ package reflectinternal
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/internal/jsoninternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/internal/jsoninternal"
 )
 
 type FileWithLine struct {

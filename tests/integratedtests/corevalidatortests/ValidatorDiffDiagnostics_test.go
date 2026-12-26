@@ -27,11 +27,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/corevalidator"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/corevalidator"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ==========================================

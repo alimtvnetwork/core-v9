@@ -23,8 +23,8 @@
 package chmodhelpertestwrappers
 
 import (
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
-	"github.com/alimtvnetwork/core-v9/chmodhelper/chmodclasstype"
+	"github.com/karim-california/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/chmodhelper/chmodclasstype"
 )
 
 var SingleRwxTestCases = []chmodhelper.SingleRwx{

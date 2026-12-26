@@ -25,7 +25,7 @@ package chmodhelper
 import (
 	"os"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 func GetExistingChmod(filePath string) (os.FileMode, error) {

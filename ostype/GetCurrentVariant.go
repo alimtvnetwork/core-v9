@@ -22,7 +22,7 @@
 
 package ostype
 
-import "github.com/alimtvnetwork/core-v9/osconsts"
+import "github.com/karim-california/core-v9/osconsts"
 
 func GetCurrentVariant() Variation {
 	return GetVariant(osconsts.CurrentOperatingSystem)

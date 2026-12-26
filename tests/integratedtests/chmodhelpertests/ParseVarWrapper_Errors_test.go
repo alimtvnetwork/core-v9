@@ -25,9 +25,9 @@ package chmodhelpertests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
-	"github.com/alimtvnetwork/core-v9/chmodhelper/chmodins"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/chmodhelper/chmodins"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── ParseRwxOwnerGroupOtherToRwxVariableWrapper: Owner error ──

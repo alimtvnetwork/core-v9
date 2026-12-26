@@ -23,8 +23,8 @@
 package defaultcapacity
 
 import (
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/constants/percentconst"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/constants/percentconst"
 )
 
 func PredictiveDefaultSmall(possibleLen int) int {

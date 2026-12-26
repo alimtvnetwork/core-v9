@@ -25,10 +25,10 @@ package chmodhelpertests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/tests/testwrappers/chmodhelpertestwrappers"
+	"github.com/karim-california/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/tests/testwrappers/chmodhelpertestwrappers"
 )
 
 func Test_VerifyRwxChmodUsingRwxInstructions_Unix(t *testing.T) {

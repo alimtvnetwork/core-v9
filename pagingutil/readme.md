@@ -136,7 +136,7 @@ The `pagingValidation.go` file provides focused predicate functions used by `Get
 ## Usage
 
 ```go
-import "github.com/alimtvnetwork/core-v9/pagingutil"
+import "github.com/karim-california/core-v9/pagingutil"
 
 // Total pages
 pages := pagingutil.GetPagesSize(10, 95) // 10

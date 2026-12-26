@@ -23,7 +23,7 @@
 package stringslice
 
 import (
-	"github.com/alimtvnetwork/core-v9/constants"
+	"github.com/karim-california/core-v9/constants"
 )
 
 // LinesSimpleProcessNoEmpty split text using constants.NewLineUnix

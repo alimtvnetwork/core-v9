@@ -22,7 +22,7 @@
 
 package corerange
 
-import "github.com/alimtvnetwork/core-v9/internal/strutilinternal"
+import "github.com/karim-california/core-v9/internal/strutilinternal"
 
 type RangeAny struct {
 	*BaseRange

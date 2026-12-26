@@ -31,9 +31,9 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/internal/pathinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/internal/pathinternal"
 )
 
 type SimpleFileReaderWriter struct {

@@ -28,7 +28,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/corecmp"
+	"github.com/karim-california/core-v9/corecmp"
 )
 
 // DraftType

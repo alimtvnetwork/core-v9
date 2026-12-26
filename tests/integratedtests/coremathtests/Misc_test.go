@@ -26,8 +26,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coremath"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coremath"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // TestMaxByte verifies MaxByte returns the larger byte.

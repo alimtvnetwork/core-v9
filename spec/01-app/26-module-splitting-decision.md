@@ -6,7 +6,7 @@
 
 ## Context
 
-The `github.com/alimtvnetwork/core-v9` repository is a single Go module containing ~62 top-level packages, ~15 internal packages, and ~65 test packages. As the codebase has grown (generics adoption, new collection types, expanded test suites), the question arises: should this monorepo be split into multiple Go modules?
+The `github.com/karim-california/core-v9` repository is a single Go module containing ~62 top-level packages, ~15 internal packages, and ~65 test packages. As the codebase has grown (generics adoption, new collection types, expanded test suites), the question arises: should this monorepo be split into multiple Go modules?
 
 This document evaluates the trade-offs and recommends an approach.
 
@@ -59,7 +59,7 @@ issetter           —  45 imports
 
 ### Option A: Keep Single Module (Monorepo) ✅ RECOMMENDED
 
-Keep `github.com/alimtvnetwork/core-v9` as one `go.mod`.
+Keep `github.com/karim-california/core-v9` as one `go.mod`.
 
 **Pros:**
 - Zero versioning coordination overhead
@@ -94,15 +94,15 @@ core-testing/     → coretests/*, corevalidator, testconsts
 - **Circular dependency risk**: `coredata` → `errcore` → `internal/reflectinternal` → used by `coredata/coredynamic`. Splitting requires careful layering.
 - **Version coordination**: Any interface change in `core-foundation` forces synchronized releases across all downstream modules.
 - **CI complexity**: Multiple pipelines, cross-module integration tests, release orchestration.
-- **Breaking change for all consumers**: Every `import "github.com/alimtvnetwork/core-v9/..."` path changes.
+- **Breaking change for all consumers**: Every `import "github.com/karim-california/core-v9/..."` path changes.
 
 ### Option C: Extract Only Leaf Packages
 
 Extract zero-dependency packages as standalone modules:
 ```
-github.com/alimtvnetwork/core-v9-constants
-github.com/alimtvnetwork/core-v9-dtformats
-github.com/alimtvnetwork/core-v9-filemode
+github.com/karim-california/core-v9-constants
+github.com/karim-california/core-v9-dtformats
+github.com/karim-california/core-v9-filemode
 ```
 
 **Pros:**
@@ -128,7 +128,7 @@ github.com/alimtvnetwork/core-v9-filemode
 
 3. **The monorepo is not large enough to justify splitting.** With only 3 external dependencies and ~62 packages, the module is well within the size range where a single `go.mod` is the standard Go practice (cf. `golang.org/x/tools`, `k8s.io/apimachinery`).
 
-4. **Consumer impact is minimal.** All known consumers are within the `alimtvnetwork` organization, so the "pull entire module" cost is negligible (Go module cache + proxy handle this efficiently).
+4. **Consumer impact is minimal.** All known consumers are within the `karim-california` organization, so the "pull entire module" cost is negligible (Go module cache + proxy handle this efficiently).
 
 5. **Leaf package extraction (Option C) has poor ROI.** The zero-dependency packages are tiny and rarely imported independently.
 

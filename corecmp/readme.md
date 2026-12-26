@@ -75,8 +75,8 @@ All comparator functions return `corecomparator.Compare`:
 
 ```go
 import (
-    "github.com/alimtvnetwork/core-v9/corecmp"
-    "github.com/alimtvnetwork/core-v9/corecomparator"
+    "github.com/karim-california/core-v9/corecmp"
+    "github.com/karim-california/core-v9/corecomparator"
 )
 
 result := corecmp.Integer(5, 3)

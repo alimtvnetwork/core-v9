@@ -23,7 +23,7 @@
 package defaultcapacity
 
 import (
-	"github.com/alimtvnetwork/core-v9/constants/percentconst"
+	"github.com/karim-california/core-v9/constants/percentconst"
 )
 
 // PredictiveFiftyPercentIncrement Result must be positive possibleLen * multiplier + additionalCap.

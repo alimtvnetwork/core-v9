@@ -25,7 +25,7 @@ package coreinterface
 import (
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coredata/corejson"
 )
 
 type CoreDefiner interface {

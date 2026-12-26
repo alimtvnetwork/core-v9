@@ -23,9 +23,9 @@
 package coreinstruction
 
 import (
-	"github.com/alimtvnetwork/core-v9/corecomparator"
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
-	"github.com/alimtvnetwork/core-v9/regexnew"
+	"github.com/karim-california/core-v9/corecomparator"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/regexnew"
 )
 
 type StringCompare struct {

@@ -25,8 +25,8 @@ package corerangetests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corerange"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coredata/corerange"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ── NewStartEndStringUsingLines ──

@@ -26,8 +26,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/corefuncs"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/corefuncs"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // sampleFunc is a helper for GetFuncName tests.

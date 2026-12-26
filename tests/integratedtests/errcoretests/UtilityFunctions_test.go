@@ -26,9 +26,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/namevalue"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/namevalue"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // ══════════════════════════════════════════════════════════════════════════════

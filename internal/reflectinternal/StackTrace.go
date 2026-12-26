@@ -26,8 +26,8 @@ import (
 	"fmt"
 	"path/filepath"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/internal/jsoninternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/internal/jsoninternal"
 )
 
 type StackTrace struct {

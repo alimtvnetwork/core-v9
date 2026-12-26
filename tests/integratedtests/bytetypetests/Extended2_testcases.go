@@ -23,9 +23,9 @@
 package bytetypetests
 
 import (
-	"github.com/alimtvnetwork/core-v9/bytetype"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/bytetype"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 var extIsCompareResultTestCases = []coretestcases.CaseV1{

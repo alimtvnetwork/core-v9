@@ -17,7 +17,7 @@ No boolean flag parameters. Suffix sequence: Base+Filter+Type+Lock+If+Must.
 Pointer receivers are mandatory for methods requiring nil-safety.
 PowerShell modules target ≤150 lines. CRLF required. PS scripts cannot overwrite Go source.
 Directory creation (e.g., `os.MkdirAll`) must use `0755` (dirDefaultChmod).
-Module path: `github.com/alimtvnetwork/core-v9` (renamed from `core`). Go 1.25.
+Module path: `github.com/karim-california/core-v9` (renamed from `core`). Go 1.25.
 CI uses `golangci-lint` with `version: latest` to match Go version.
 Pending issues tracked in single file: `.lovable/memory/pending-issues/01-pending-issues-tracker.md`.
 Suggestions tracked in single file: `.lovable/memory/suggestions/01-suggestions-tracker.md`.

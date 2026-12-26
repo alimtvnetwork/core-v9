@@ -3,7 +3,7 @@
 > Single source of truth for handoff to another AI. Edit in place; do not split.
 
 **Last Updated**: 2026-05-04
-**Module**: `github.com/alimtvnetwork/core-v9` (Go 1.25)
+**Module**: `github.com/karim-california/core-v9` (Go 1.25)
 **Current coverage**: ~58.7% (regressed from 81.2% — see pending issues P-001..P-004)
 
 Companion files:

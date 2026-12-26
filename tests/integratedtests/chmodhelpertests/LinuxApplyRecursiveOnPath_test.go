@@ -25,10 +25,10 @@ package chmodhelpertests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper"
-	"github.com/alimtvnetwork/core-v9/coretests"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
-	"github.com/alimtvnetwork/core-v9/tests/testwrappers/chmodhelpertestwrappers"
+	"github.com/karim-california/core-v9/chmodhelper"
+	"github.com/karim-california/core-v9/coretests"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/tests/testwrappers/chmodhelpertestwrappers"
 )
 
 func Test_LinuxApplyRecursiveOnPath_Unix(t *testing.T) {

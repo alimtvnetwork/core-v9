@@ -27,8 +27,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corejson"
 )
 
 // TypedSimpleRequest is a generic, strongly-typed version of SimpleRequest.

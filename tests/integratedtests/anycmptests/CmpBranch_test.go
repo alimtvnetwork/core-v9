@@ -25,8 +25,8 @@ package anycmptests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/anycmp"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/anycmp"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_Cmp_SamePointer_Verification(t *testing.T) {

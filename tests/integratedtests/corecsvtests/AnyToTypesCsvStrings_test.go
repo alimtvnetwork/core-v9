@@ -25,8 +25,8 @@ package corecsvtests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/corecsv"
-	"github.com/alimtvnetwork/core-v9/coretests/coretestcases"
+	"github.com/karim-california/core-v9/corecsv"
+	"github.com/karim-california/core-v9/coretests/coretestcases"
 )
 
 func Test_AnyToTypesCsvStrings_SingleQuote_Verification(t *testing.T) {

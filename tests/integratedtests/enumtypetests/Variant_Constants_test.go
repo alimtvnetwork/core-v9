@@ -26,8 +26,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coreimpl/enumimpl/enumtype"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coreimpl/enumimpl/enumtype"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_Variant_Constants(t *testing.T) {

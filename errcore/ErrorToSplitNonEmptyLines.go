@@ -22,7 +22,7 @@
 
 package errcore
 
-import "github.com/alimtvnetwork/core-v9/internal/strutilinternal"
+import "github.com/karim-california/core-v9/internal/strutilinternal"
 
 func ErrorToSplitNonEmptyLines(err error) []string {
 	lines := ErrorToSplitLines(err)

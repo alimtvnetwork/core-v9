@@ -27,8 +27,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/reflectcore/reflectmodel"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/reflectcore/reflectmodel"
 )
 
 // ── MethodProcessor.InvokeError ──

@@ -26,9 +26,9 @@ import (
 	"errors"
 	"reflect"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/strutilinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/strutilinternal"
 )
 
 type SimpleResult struct {

@@ -23,8 +23,8 @@
 package issetter
 
 import (
-	"github.com/alimtvnetwork/core-v9/corecomparator"
-	"github.com/alimtvnetwork/core-v9/internal/messages"
+	"github.com/karim-california/core-v9/corecomparator"
+	"github.com/karim-california/core-v9/internal/messages"
 )
 
 // IsCompareResult Here left is v, and right is `n`

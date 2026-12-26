@@ -26,8 +26,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/enums/stringcompareas"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/enums/stringcompareas"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 func Test_Variant_Name_Verification(t *testing.T) {

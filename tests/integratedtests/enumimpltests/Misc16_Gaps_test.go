@@ -25,7 +25,7 @@ package enumimpltests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coreimpl/enumimpl"
+	"github.com/karim-california/core-v9/coreimpl/enumimpl"
 	"github.com/smartystreets/goconvey/convey"
 )
 

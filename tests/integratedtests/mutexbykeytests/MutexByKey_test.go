@@ -26,8 +26,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/mutexbykey"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/mutexbykey"
 )
 
 func Test_Get_Verification(t *testing.T) {

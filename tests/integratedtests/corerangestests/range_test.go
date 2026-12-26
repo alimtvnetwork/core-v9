@@ -25,7 +25,7 @@ package corerangestests
 import (
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corerange"
+	"github.com/karim-california/core-v9/coredata/corerange"
 	"github.com/smarty/assertions/should"
 	"github.com/smartystreets/goconvey/convey"
 )

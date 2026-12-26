@@ -23,8 +23,8 @@
 package anycmp
 
 import (
-	"github.com/alimtvnetwork/core-v9/corecomparator"
-	"github.com/alimtvnetwork/core-v9/isany"
+	"github.com/karim-california/core-v9/corecomparator"
+	"github.com/karim-california/core-v9/isany"
 )
 
 // Cmp

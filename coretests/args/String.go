@@ -27,10 +27,10 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/coredata/corestr"
-	"github.com/alimtvnetwork/core-v9/coredata/stringslice"
-	"github.com/alimtvnetwork/core-v9/coreutils/stringutil"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/coredata/corestr"
+	"github.com/karim-california/core-v9/coredata/stringslice"
+	"github.com/karim-california/core-v9/coreutils/stringutil"
 )
 
 type String string

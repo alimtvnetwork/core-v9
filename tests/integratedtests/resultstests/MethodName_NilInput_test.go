@@ -26,8 +26,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/results"
-	"github.com/alimtvnetwork/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/coretests/results"
+	"github.com/karim-california/core-v9/coretests/args"
 )
 
 // Test_Cov3_MethodName_NilInput tests MethodName with nil funcRef.

@@ -27,8 +27,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/alimtvnetwork/core-v9/coretests/args"
-	"github.com/alimtvnetwork/core-v9/isany"
+	"github.com/karim-california/core-v9/coretests/args"
+	"github.com/karim-california/core-v9/isany"
 )
 
 func Test_IsAny_Defined_Null_Verification(t *testing.T) {

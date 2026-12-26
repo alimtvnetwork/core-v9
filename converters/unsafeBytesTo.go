@@ -25,8 +25,8 @@ package converters
 import (
 	"unsafe"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/defaulterr"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/defaulterr"
 )
 
 func UnsafeBytesToStringWithErr(unsafeBytes []byte) (string, error) {

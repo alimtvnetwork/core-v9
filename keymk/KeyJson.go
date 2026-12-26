@@ -25,7 +25,7 @@ package keymk
 import (
 	"encoding/json"
 
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/coredata/corejson"
 )
 
 func (it *Key) TemplateReplacer() templateReplacer {

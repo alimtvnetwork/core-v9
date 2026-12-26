@@ -25,7 +25,7 @@ package coretests
 import (
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/errcore"
+	"github.com/karim-california/core-v9/errcore"
 )
 
 func IsErrorNonWhiteSortedEqual(

@@ -26,10 +26,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/converters"
-	"github.com/alimtvnetwork/core-v9/coreindexes"
-	"github.com/alimtvnetwork/core-v9/internal/convertinternal"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/converters"
+	"github.com/karim-california/core-v9/coreindexes"
+	"github.com/karim-california/core-v9/internal/convertinternal"
 )
 
 type RangeInt struct {

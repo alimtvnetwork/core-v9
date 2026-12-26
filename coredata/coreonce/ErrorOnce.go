@@ -26,8 +26,8 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/converters"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/converters"
 )
 
 type ErrorOnce struct {

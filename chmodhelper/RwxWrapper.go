@@ -31,14 +31,14 @@ import (
 	"os/exec"
 	"strconv"
 
-	"github.com/alimtvnetwork/core-v9/chmodhelper/chmodins"
-	"github.com/alimtvnetwork/core-v9/constants"
-	"github.com/alimtvnetwork/core-v9/constants/bitsize"
-	"github.com/alimtvnetwork/core-v9/coredata/corejson"
-	"github.com/alimtvnetwork/core-v9/errcore"
-	"github.com/alimtvnetwork/core-v9/internal/fsinternal"
-	"github.com/alimtvnetwork/core-v9/internal/osconstsinternal"
-	"github.com/alimtvnetwork/core-v9/osconsts"
+	"github.com/karim-california/core-v9/chmodhelper/chmodins"
+	"github.com/karim-california/core-v9/constants"
+	"github.com/karim-california/core-v9/constants/bitsize"
+	"github.com/karim-california/core-v9/coredata/corejson"
+	"github.com/karim-california/core-v9/errcore"
+	"github.com/karim-california/core-v9/internal/fsinternal"
+	"github.com/karim-california/core-v9/internal/osconstsinternal"
+	"github.com/karim-california/core-v9/osconsts"
 )
 
 type RwxWrapper struct {

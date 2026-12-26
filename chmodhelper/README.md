@@ -85,7 +85,7 @@ chmodhelper/
 ### Checking Permissions
 
 ```go
-import "github.com/alimtvnetwork/core-v9/chmodhelper"
+import "github.com/karim-california/core-v9/chmodhelper"
 
 // Check if path exists
 exists := chmodhelper.IsPathExists("/tmp/myfile")
